@@ -6,6 +6,6 @@
   "license": "MIT",
   "dependencies": {
     "base-64": "^0.1.0",
-    "uuid": "^2.0.3"
+    "uuid": "^14.0.0"
   }
 }
